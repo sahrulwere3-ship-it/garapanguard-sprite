@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+garapans.json
+.env
+*.key
+*.pem
